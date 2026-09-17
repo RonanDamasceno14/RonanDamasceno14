@@ -35,3 +35,12 @@ Busco oportunidades de estágio ou nível Júnior em Tecnologia, onde possa apli
 * Redes de Computadores
 * Hardware e Software
 * Diagnóstico e Resolução de Problemas
+
+## Objetivo Profissional
+
+Atualmente busco oportunidades de **estágio ou nível Júnior em Tecnologia**, com interesse em áreas como Desenvolvimento de Software, Dados, QA/Testes e Suporte Técnico.
+
+## Contato
+
+- LinkedIn: www.linkedin.com/in/ronandamasceno14
+- E-mail: ronancouni@gmail.com
