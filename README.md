@@ -1,46 +1,40 @@
-# Olá, eu sou Ronan Damasceno
+# Ronan Damasceno
 
-Sou estudante de Engenharia de Software e profissional de Tecnologia da Informação, com experiência em suporte técnico, sistemas, redes e resolução de problemas.
-Atualmente, estou ampliando minha atuação em desenvolvimento de software, dados e qualidade de software, utilizando principalmente Python, SQL, Django, Git e GitHub.
-Busco oportunidades de estágio ou nível Júnior em Tecnologia, onde possa aplicar minha experiência prática, desenvolver novas competências e contribuir com soluções reais.
+Estudante de Engenharia de Software (Univassouras) e profissional de TI, com experiência em suporte técnico, sistemas, redes, processamento de dados e resolução de problemas.
 
-## Tecnologias e Ferramentas
+Busco oportunidades de **estágio ou nível júnior** em desenvolvimento de software, dados, QA e suporte técnico. Aqui reúno projetos demonstráveis, aplicações em desenvolvimento e estudos técnicos.
 
-### Linguagens
+[Meu LinkedIn](https://www.linkedin.com/in/ronandamasceno14/) · [Contato profissional](mailto:ronancouni@gmail.com)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,sql" />
-</p>
+## Portfólio público
 
-### Desenvolvimento
+| Projeto | O que demonstra | Tecnologias |
+|---|---|---|
+| [Análise de dados de vendas](https://github.com/RonanDamasceno14/analise-dados-vendas) | Pipeline reproduzível de dados sintéticos, indicadores, validação e testes automatizados | Python, Pandas, SQLite, GitHub Actions |
+| [Desafio Target](https://github.com/RonanDamasceno14/Desafio-Target) | Exercícios de programação envolvendo comissão, movimentação de estoque e datas | Python, JSON |
+| [Algoritmos de ordenação](https://github.com/RonanDamasceno14/Algoritmos-Ordenacao) | Trabalho acadêmico sobre algoritmos de ordenação; arquivos em formato compactado | Lógica de programação, algoritmos |
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=django,git,github,vscode" />
-</p>
+## Projetos em desenvolvimento
 
-### Banco de Dados e Dados
+Projetos comerciais, educacionais e institucionais com código privado. As descrições mostram o estágio real de cada iniciativa, sem divulgar dados internos.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres" />
-</p>
+| Projeto | Escopo | Situação |
+|---|---|---|
+| Aplicativo mobile de e-commerce | Catálogo, filtros, favoritos, carrinho e checkout simulado | Beta técnica, React Native, Expo, TypeScript e testes de domínio |
+| Mar na Mão | Previsão de condições do mar para surfistas | Protótipo Android com backend Python e integração de APIs |
+| CONECTA | Plataforma de estudos colaborativos com foco em acessibilidade | Requisitos, arquitetura, UX e prototipação |
+| Solução institucional de agendamentos | Organização de serviços e calendário de espaços | Em homologação, backend HTTP e banco relacional |
 
-* SQL
-* PostgreSQL
-* Pandas
-* Análise e Visualização de Dados
+## Conhecimentos e ferramentas
 
-### Infraestrutura e Suporte
+- **Desenvolvimento:** Python, Django, APIs REST, HTML/CSS, React Native, Expo, TypeScript.
+- **Dados:** SQL, Pandas, PostgreSQL, MariaDB, MongoDB e modelagem de dados.
+- **Qualidade e colaboração:** Git, GitHub, testes automatizados e GitHub Actions.
+- **TI:** Windows, redes, hardware, software, suporte e diagnóstico.
 
-* Windows
-* Redes de Computadores
-* Hardware e Software
-* Diagnóstico e Resolução de Problemas
+## Formação complementar
 
-## Objetivo Profissional
+- Jornada Python — Hashtag Treinamentos, 8 horas, maio de 2026.
+- Imersão IA Revolution — Tetra Educação, 8 horas, setembro de 2026.
 
-Atualmente busco oportunidades de **estágio ou nível Júnior em Tecnologia**, com interesse em áreas como Desenvolvimento de Software, Dados, QA/Testes e Suporte Técnico.
-
-## Contato
-
-- LinkedIn: www.linkedin.com/in/ronandamasceno14
-- E-mail: ronancouni@gmail.com
+Estou aberto a conversar sobre oportunidades e projetos. Veja também meu [perfil profissional no LinkedIn](https://www.linkedin.com/in/ronandamasceno14/).
